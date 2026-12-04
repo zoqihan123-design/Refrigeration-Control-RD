@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "refrigeration-control-rd"
+version = "0.1.0"
+description = "Refrigeration system control research and development examples"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.scripts]
+refrigeration-control-rd = "refrigeration_control_rd.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
